@@ -1,4 +1,4 @@
-# Sistema CRUD de Usuários - Saint-Gobain
+# Sistema CRUD de Usuários
 
 Sistema completo de gerenciamento de usuários desenvolvido em PHP com integração ao banco de dados MySQL, utilizando as cores corporativas da Saint-Gobain.
 
